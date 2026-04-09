@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Каткова Фотограф</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav nav--solid" id="nav">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">Каткова</a>
+            <button class="nav__burger" id="burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="index.html" class="nav__link">Главная</a></li>
+                <li><a href="works.html" class="nav__link">Работы</a></li>
+                <li><a href="contact.html" class="nav__link nav__link--active">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 class="page-header__title">Свяжитесь со мной</h1>
+        <p class="page-header__text">Буду рада обсудить вашу фотосессию</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section">
+        <div class="container">
+            <div class="contact__grid">
+                <!-- Contact Form -->
+                <div class="contact__form-wrapper">
+                    <h2 class="section__subtitle">Напишите мне</h2>
+                    <h3 class="section__title">Форма обратной связи</h3>
+                    <form class="contact__form" id="contactForm">
+                        <div class="form__group">
+                            <input type="text" id="name" name="name" class="form__input" placeholder=" " required>
+                            <label for="name" class="form__label">Ваше имя</label>
+                        </div>
+                        <div class="form__group">
+                            <input type="email" id="email" name="email" class="form__input" placeholder=" " required>
+                            <label for="email" class="form__label">Email</label>
+                        </div>
+                        <div class="form__group">
+                            <input type="tel" id="phone" name="phone" class="form__input" placeholder=" ">
+                            <label for="phone" class="form__label">Телефон</label>
+                        </div>
+                        <div class="form__group">
+                            <select id="service" name="service" class="form__input form__select" required>
+                                <option value="" disabled selected>Выберите тип съёмки</option>
+                                <option value="children">Детская фотосессия</option>
+                                <option value="portrait">Портретная съёмка</option>
+                                <option value="wedding">Свадебная съёмка</option>
+                                <option value="nature">Природа / Пейзажи</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <textarea id="message" name="message" class="form__input form__textarea" placeholder=" " rows="5" required></textarea>
+                            <label for="message" class="form__label">Сообщение</label>
+                        </div>
+                        <button type="submit" class="btn btn--primary" id="submitBtn">
+                            <span class="btn__text">Отправить</span>
+                            <span class="btn__loading" style="display:none;">Отправка...</span>
+                        </button>
+                        <div class="form__status" id="formStatus"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact__info">
+                    <h2 class="section__subtitle">Контакты</h2>
+                    <h3 class="section__title">Как со мной связаться</h3>
+
+                    <div class="contact__methods">
+                        <a href="mailto:katkova@example.com" class="contact__method">
+                            <div class="contact__method-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>katkova@example.com</p>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/79001234567" target="_blank" rel="noopener" class="contact__method">
+                            <div class="contact__method-icon contact__method-icon--whatsapp">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21l1.5-5.5A9 9 0 1 1 9.5 20.5L3 21z"/><path d="M9 10a1 1 0 0 1 1-1h.01M14 10a1 1 0 0 1 1-1h.01M9.5 15.5a5 5 0 0 0 5 0"/></svg>
+                            </div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+7 (900) 123-45-67</p>
+                            </div>
+                        </a>
+
+                        <a href="https://t.me/katkova_photo" target="_blank" rel="noopener" class="contact__method">
+                            <div class="contact__method-icon contact__method-icon--telegram">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 3L1 11l7 2.5M21 3l-7 18-5-12.5M21 3L8 13.5"/></svg>
+                            </div>
+                            <div>
+                                <h4>Telegram</h4>
+                                <p>@katkova_photo</p>
+                            </div>
+                        </a>
+
+                        <a href="https://instagram.com/katkova_photo" target="_blank" rel="noopener" class="contact__method">
+                            <div class="contact__method-icon contact__method-icon--instagram">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                            </div>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p>@katkova_photo</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Decorative quote -->
+                    <div class="contact__quote">
+                        <blockquote>
+                            &laquo;Фотография — это история, которую я не могу выразить словами&raquo;
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">Каткова</a>
+                    <p>Профессиональная фотография для ваших лучших моментов</p>
+                </div>
+                <div class="footer__nav">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="works.html">Работы</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h4>Соцсети</h4>
+                    <div class="footer__social-links">
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Telegram" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 3L1 11l7 2.5M21 3l-7 18-5-12.5M21 3L8 13.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21l1.5-5.5A9 9 0 1 1 9.5 20.5L3 21z"/><path d="M9 10a1 1 0 0 1 1-1h.01M14 10a1 1 0 0 1 1-1h.01M9.5 15.5a5 5 0 0 0 5 0"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Каткова. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

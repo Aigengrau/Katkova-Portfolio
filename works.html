@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работы — Каткова Фотограф</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav nav--solid" id="nav">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">Каткова</a>
+            <button class="nav__burger" id="burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="index.html" class="nav__link">Главная</a></li>
+                <li><a href="works.html" class="nav__link nav__link--active">Работы</a></li>
+                <li><a href="contact.html" class="nav__link">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 class="page-header__title">Мои работы</h1>
+        <p class="page-header__text">Каждый кадр — это маленькая история</p>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="gallery section">
+        <div class="container">
+            <div class="gallery__filters">
+                <button class="gallery__filter gallery__filter--active" data-filter="all">Все</button>
+                <button class="gallery__filter" data-filter="children">Дети</button>
+                <button class="gallery__filter" data-filter="nature">Природа</button>
+                <button class="gallery__filter" data-filter="portraits">Портреты</button>
+                <button class="gallery__filter" data-filter="wedding">Свадьба</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery__grid" id="galleryGrid">
+                <!-- Children -->
+                <div class="gallery__item" data-category="children" id="children">
+                    <div class="placeholder-image"><span>Дети 1</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Дети</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="children">
+                    <div class="placeholder-image"><span>Дети 2</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Дети</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="children">
+                    <div class="placeholder-image"><span>Дети 3</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Дети</span>
+                    </div>
+                </div>
+                <div class="gallery__item gallery__item--wide" data-category="children">
+                    <div class="placeholder-image"><span>Дети 4</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Дети</span>
+                    </div>
+                </div>
+
+                <!-- Nature -->
+                <div class="gallery__item gallery__item--tall" data-category="nature" id="nature">
+                    <div class="placeholder-image"><span>Природа 1</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Природа</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="nature">
+                    <div class="placeholder-image"><span>Природа 2</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Природа</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="nature">
+                    <div class="placeholder-image"><span>Природа 3</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Природа</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="nature">
+                    <div class="placeholder-image"><span>Природа 4</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Природа</span>
+                    </div>
+                </div>
+
+                <!-- Portraits -->
+                <div class="gallery__item" data-category="portraits" id="portraits">
+                    <div class="placeholder-image"><span>Портрет 1</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Портреты</span>
+                    </div>
+                </div>
+                <div class="gallery__item gallery__item--tall" data-category="portraits">
+                    <div class="placeholder-image"><span>Портрет 2</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Портреты</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="portraits">
+                    <div class="placeholder-image"><span>Портрет 3</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Портреты</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="portraits">
+                    <div class="placeholder-image"><span>Портрет 4</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Портреты</span>
+                    </div>
+                </div>
+
+                <!-- Wedding -->
+                <div class="gallery__item gallery__item--wide" data-category="wedding" id="wedding">
+                    <div class="placeholder-image"><span>Свадьба 1</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Свадьба</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="wedding">
+                    <div class="placeholder-image"><span>Свадьба 2</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Свадьба</span>
+                    </div>
+                </div>
+                <div class="gallery__item" data-category="wedding">
+                    <div class="placeholder-image"><span>Свадьба 3</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Свадьба</span>
+                    </div>
+                </div>
+                <div class="gallery__item gallery__item--tall" data-category="wedding">
+                    <div class="placeholder-image"><span>Свадьба 4</span></div>
+                    <div class="gallery__item-overlay">
+                        <span class="gallery__item-category">Свадьба</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" aria-label="Закрыть">&times;</button>
+        <button class="lightbox__prev" aria-label="Предыдущее">&lsaquo;</button>
+        <button class="lightbox__next" aria-label="Следующее">&rsaquo;</button>
+        <div class="lightbox__content">
+            <img src="" alt="" class="lightbox__image" id="lightboxImage">
+        </div>
+        <div class="lightbox__counter" id="lightboxCounter"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">Каткова</a>
+                    <p>Профессиональная фотография для ваших лучших моментов</p>
+                </div>
+                <div class="footer__nav">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="works.html">Работы</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h4>Соцсети</h4>
+                    <div class="footer__social-links">
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Telegram" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 3L1 11l7 2.5M21 3l-7 18-5-12.5M21 3L8 13.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21l1.5-5.5A9 9 0 1 1 9.5 20.5L3 21z"/><path d="M9 10a1 1 0 0 1 1-1h.01M14 10a1 1 0 0 1 1-1h.01M9.5 15.5a5 5 0 0 0 5 0"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Каткова. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
